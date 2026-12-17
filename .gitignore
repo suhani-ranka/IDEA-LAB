@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+client/dist/
+server/dist/
+
+# Local MongoDB database
+server/.mongo-data/
+server/data/
+
+# Logs
+*.log
